@@ -9,9 +9,14 @@ public class Main {
             System.out.print("Digite um número(Digite 0 para sair): ");
             int num = sc.nextInt();
 
-            if (num == 0){
+            if (num == 0) {
                 System.out.println("Saindo... até logo!");
                 break;
+            }
+
+            System.out.println("Tabuada do " + num + ":");
+            for (int i = 1; i <= 10; i++) {
+                System.out.println("1 x " + num + " = " + num*i);
             }
         }
     }
